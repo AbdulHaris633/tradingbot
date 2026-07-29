@@ -1,0 +1,15 @@
+# secrets - NEVER commit
+.env
+
+# local environment / caches
+.venv/
+__pycache__/
+*.pyc
+
+# generated data (regenerate with download_history.py / download_macro.py
+# / build_features.py) - candles.sqlite alone is 500MB
+data/
+logs/
+
+# trained models (regenerate with train_model.py)
+models/

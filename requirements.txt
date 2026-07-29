@@ -1,0 +1,17 @@
+# broker (cTrader spot metals)
+ctrader-open-api>=0.9.2
+twisted
+service_identity
+python-dotenv
+requests
+
+# research / data stack
+pandas
+numpy
+pyarrow
+lightgbm        # needs: brew install libomp
+scikit-learn
+scipy
+
+# broker (Alpaca paper-trading track, GLD proxy)
+alpaca-py
